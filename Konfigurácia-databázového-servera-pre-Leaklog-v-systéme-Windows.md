@@ -78,3 +78,20 @@ Zmeny uložte a reštartujte server.
 Pripojte sa k databáze z programu Leaklog.
 
 [[/images/07-leaklog.png]]
+
+Nastavenie zabezpečeného prístupu do databázy
+---------------------------------------------
+
+Nastavenie zabezpečeného prístupu pomocou SSL realizujte nasledovne (podľa
+oficiálnej [dokumentácie][SSL]):
+
+`cd C:\pgsql\data` (umiestnenie priečinka `data` môže byť rôzne)  
+`openssl req -new -text -out server.req`  
+`openssl rsa -in privkey.pem -out server.key`  
+`del privkey.pem`  
+`openssl req -x509 -in server.req -text -key server.key -out server.crt`  
+
+[SSL]: http://www.postgresql.org/docs/9.1/static/ssl-tcp.html
+
+V uvedenom priečinku `data` v súbore `postgresql.conf` je potrebné zmeniť riadok
+`#ssl = off` na `ssl = on`.
