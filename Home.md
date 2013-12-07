@@ -8,7 +8,7 @@ the percentage of leakage.
 ## Documentation
 
 * [[English|Documentation]]
-* [[Slovak|Dokumentácia]]
+* [Slovak](wiki/Dokumenta%CC%81cia)
 
 ## Installation
 
