@@ -1,6 +1,3 @@
-Konfigurácia databázového servera pre Leaklog
-=============================================
-
 Komu je tento dokument určený
 -----------------------------
 

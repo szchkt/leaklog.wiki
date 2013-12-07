@@ -1,6 +1,3 @@
-Konfigurácia databázového servera pre Leaklog v systéme Windows
-===============================================================
-
 Komu je tento dokument určený
 -----------------------------
 
