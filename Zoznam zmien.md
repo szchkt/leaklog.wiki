@@ -1,0 +1,171 @@
+## 1.0.0-PREVIEW4
+
+- Leaklog odteraz používa databázu **RefProp** na výpočet teplôt zo zadaných tlakov
+	- Vďaka tomu podporuje viac chladív vrátane zmesí, pre ktoré doteraz dával nesprávne výsledky
+- Podpora displejov s vysokým rozlíšením, tzv. retina displejov (Mac aj Windows)
+- Leaklog už nemení aktuálny pohľad po upravovaní záznamu
+- Aktuálny výber sa nestratí po aktivovaní funkcie Krok späť
+- Zlepšenia vzhľadu programu vrátane nového dialógu O programe Leaklog
+- Ďalšie menšie zlepšenia a mnohé opravené chyby
+
+## 1.0.0-PREVIEW3
+
+- **Automatické ukladanie** – nastaviteľné cez menu *Databáza* > *Automatické ukladanie…* na jednu z nasledujúcich možností:
+	- Neukladať automaticky
+	- Okamžite uložiť všetky zmeny
+	- Uložiť všetky zmeny po 10 minútach nečinnosti
+	- Opýtať sa po 10 minútach nečinnosti
+- Pridaná možnosť vyberať dátumy z kalendára namiesto zadávania ručne
+- Kontaktné osoby, ktoré boli použité v kontrole (pole Prevzal) už nie je možné odstrániť, namiesto toho je možné ich skryť
+- Lepšia podpora OS X 10.9 (Mavericks)
+- Ďalšie menšie zlepšenia a opravené chyby
+
+## 1.0.0-PREVIEW2
+
+- Podpora kariet (tabov), ktorých obsah si program pamätá aj po zatvorení databázy
+- Pridané tlačidlá na zrušenie aktuálneho výberu (zákazníka, okruhu, kontroly, …)
+- V paneloch vybraných položiek sa zobrazuje viac informácií o položkách (zákazníkoch, okruhoch, …)
+- Zlúčený zoznam typov položiek a zoznam kategórií položiek montážnych listov do jedného zoznamu
+- Pridané vyhľadávacie pole na panelu nástrojov a funkcia nájsť všetky výskyty hľadaného slova
+- Odstránené tlačidlá naspäť a dopredu, keďže vďaka zjednodušenej navigácii už nie sú potrebné (pozn. funkcia krok späť v programe ostáva)
+- Opravený export zákazníka, okruhu a kontroly
+- Pri odstraňovaní položiek (zákazníkov, okruhov, …) program nedovolí odstránenie potvrdiť, kým správne nezadáte kontrolný text (doteraz bolo možné potvrdiť aj nesprávne zadaný text, pričom k odstráneniu nedošlo)
+- Ďalšie menšie zlepšenia a opravené chyby
+
+## 1.0.0-PREVIEW1
+
+Táto verzia prináša úplne nové rozhranie, ktoré bolo navrhnuté na základe našich a vašich skúseností s programom tak, aby prácu s ním čo najviac urýchlilo. Naším veľkým cieľom bolo minimalizovať počet kliknutí potrebných na to, aby sme sa dostali na požadované miesto v programe. V niektorých prípadoch sa nám podarilo dostať zo štyroch kliknutí na jedno, čo výrazne zvyšuje komfort používania programu.
+
+Ústredným ovládacím prvkom sa stáva zoznam „pohľadov“ (obrazoviek) na ľavej strane. Tento zoznam nahrádza sekcie programu (Servisná organizácia, Jednoduchý záznamník, Podrobný záznamník), tlačidlá s lupami a dokonca aj vysúvaciu ponuku tabuliek kontrol.
+
+Program tiež zobrazuje pre každú vybranú položku (zákazníka, okruh, kontrolu) samostatný panel s možnosťou upraviť alebo odstrániť túto položku. Výsledkom je, že naraz je na obrazovke menej tlačidiel ako predtým.
+
+Do programu neskôr pribudnú karty (taby), známe z webových prehliadačov. V každej karte bude možné otvoriť napr. iného zákazníka. Program si bude navyše pamätať karty a ich obsah aj po zatvorení programu.
+
+[[http://szchkt.org/public/images/leaklog/Leaklog-1.0.0-PREVIEW2-win-store_view.png|frame|alt=Nové rozhranie programu vo Windows 8]]
+
+[[http://szchkt.org/public/images/leaklog/Leaklog-1.0.0-PREVIEW2-mac-inspections_view.png|frame|alt=Nové rozhranie programu v OS X]]
+
+V systéme Windows sa program inštaluje samostatne tak, aby neovplyvnil stabilnú verziu Leaklogu. Databázové súbory sa budú naďalej otvárať v stabilnej verzii, pokiaľ si počas inštalácie nezvolíte opak. Ukážku je možné kedykoľvek odinštalovať bez toho, aby bola ovplyvnená stabilná verzia.
+
+## 0.9.9.2
+
+- Oznamovanie únikov podľa druhu nasadenia okruhu, viac sa dočítate tu: http://szchkt.org/forum/viewtopic.php?pid=162#p162
+
+## 0.9.9.1
+
+- Opravená chyba, ktorá spôsobovala zobrazenie informácie o zlyhaní aktualizácie po spustení programu
+- Opravená chyba, ktorá zabraňovala meniť dátum uvedenia okruhu do prevádzky
+- Opravené chýbajúce upozornenia na nadlimitný únik chladiva pre okruhy uvedené do prevádzky po 4.7.2011
+- Opravené tlačenie a export tabuliek pre všetky okruhy zákazníka, kde každý okruh má byť na samostatnej strane
+
+## 0.9.9
+
+- Funkcia Krok späť – možnosť vrátiť vykonané zmeny od posledného uloženia
+- Zobrazenie dátumov v poradí deň.mesiac.rok, možnosť voľby niekoľkých formátov zobrazenia (vrátane pôvodného formátu)
+- Možnosť nastaviť chladivo pôvodného a nového okruhu pri vyraďovaní a duplikovaní okruhu
+- Filter v oznámení prevádzkovateľa, možnosť filtrovať podľa druhu nasadenia aj v zozname okruhov
+- Pridané chladivá R1234yf, R236fa, R245fa, R290, R407F, R437A, R600a, SF6
+- Pridaný druh nasadenia domáce chladenie
+- Opravené chyby v montážnych listoch (vrátane výpočtu celkovej sumy)
+- Ako východiskový priečinok pre ukladanie a otváranie súborov sa používa používateľský (domovský) priečinok
+- Opravená podpora obrázkov v databázach PostgreSQL
+- Opravený výber obchodného partnera pri pridávaní záznamu o nakladaní s chladivom
+- Mnohé ďalšie opravené chyby
+
+## 0.9.8
+
+- Po doplnení chladiva v nenominálnej kontrole sa v agende naplánuje nielen kontrola do 30 dní, ale aj pravidelná kontrola (kontrola do 30 dní z agendy zmizne až po pridaní kontroly bez doplnenia chladiva)
+- Nové prehľadnejšie dialógové okno na pridávanie/úpravu kontrol, pamätá si svoju veľkosť a nastavenie
+- Podrobné informácie o zákazníkovi a okruhu v zozname okruhov a kontrol sa už nezobrazujú hneď, ale až po kliknutí na jeden z nadpisov (program si voľbu pamätá)
+- Program si pamätá stĺpce, podľa ktorých sú usporiadané zoznamy
+- Možnosť zobraziť stĺpce dátum zmeny a autor (autor je zadaný len pre vzdialené databázy)
+- Program si pamätá, či bolo okno naposledy maximalizované (Windows)
+- Podpora režimu celej obrazovky (Macintosh, OS X 10.7+)
+- Pridané priemyselné chladenie ako druh nasadenia, oznamovanie údajov podľa druhov nasadenia
+- Lepšia podpora pre Windows 8
+- Proxy ikona dokumentu v záhlaví okna (Macintosh)
+- Ďalšie opravy a vylepšenia
+
+## 0.9.8-PREVIEW10
+
+- Po doplnení chladiva v nenominálnej kontrole sa v agende naplánuje kontrola do 30 dní
+- Možnosť vyradiť všetky okruhy zákazníka naraz
+- Možnosť duplikovať okruh a vyradiť pôvodný v jednom kroku (užitočné napr. v prípade, že sa v okruhu zmenilo chladivo)
+- Okruhy sa už duplikujú kompletne s kompresormi a jednotkami
+- Pri duplikovaní kontroly sa už duplikujú aj hodnoty premenných pre jednotlivé kompresory
+- Opravená chyba, ktorá spôsobovala, že sa niektoré premenné v podrobnostiach o kontrole zobrazovali dvakrát
+- Ďalšie opravy a vylepšenia
+
+## 0.9.8-PREVIEW9
+
+- Podpora viacerých nominálnych kontrol
+- Chladivo zhodnotené pri nominálnej kontrole sa odpočíta od množstva chladiva v okruhu
+- Možnosť zadať kontaktné údaje dole v oznámení prevádzkovateľa priamo v programe (stačí kliknúť do jednotlivých polí a údaje dopísať)
+- Opravené viaceré chyby
+
+## 0.9.8-PREVIEW8
+
+- Opravené viaceré chyby
+
+## 0.9.8-PREVIEW7
+
+- Pridané chladivo R437A
+- Automatické prideľovanie čísel typom, kategóriám a položkám montážnych listov
+- Opravená chyba, kvôli ktorej sa zobrazilo upozornenie o nadlimitnom úniku pri zhodnotení a doplnení chladiva
+- Zmenšenie výšky dialógu o kontrole, aby sa zmestil na menšie obrazovky
+- V čísle montážneho listu sa pri použití formátu názvu s dátumom použije dátum kontroly namiesto dnešného dátumu
+- Pridaný nadpis do tabuľky kontrol (obsahuje buď názov okruhu, názov zariadenia alebo výrobcu a typ, podľa toho, čo je zadané a v tomto poradí preferencie)
+- Pridané miesto a dátum do oznámenia prevádzkovateľa, tabuľka o autorovi oznámenia sa zobrazí aj keď nie je vybraný kontrolór
+- Pridaná možnosť tvorby oznámenia prevádzkovateľa len za časť roka (možnosť určiť začiatočný a koncový mesiac)
+- Do zoznamu kategórií položiek montážnych listov pridané nastavenia zobrazenia
+
+## 0.9.8-PREVIEW6
+
+- Opravený problém s obrázkami JPEG
+- Opravená chyba pri ukladaní kontroly
+
+## 0.9.8-PREVIEW5
+
+- Vyznačenie opravy, kontrolóra, položiek montážnych listov, typov jednotiek, atď. už nespôsobuje znovunačítanie celého zoznamu
+- Podpora obrázkov vo vzdialených databázach
+- Tabuľka kontrol pre všetky okruhy zákazníka (pri tlačení sa každý okruh vytlačí na samostatnú stranu)
+- Viac ako dvojnásobné zrýchlenie načítavania tabuľky kontrol
+- Možnosť vyplniť prevádzkovateľa okruhov v dialógu o zákazníkovi
+- Zdieľanie jedného montážneho listu medzi viacerými kontrolami
+- Import kontaktných osôb a kompresorov pri spájaní databáz
+
+## 0.9.8-PREVIEW1
+
+- Montážne listy
+- Viackompresorové okruhy
+- Výkaz o činnosti kontrolóra
+- Možnosť nevyplniť niektoré hodnoty v zázname o kontrole
+- Usporiadavanie záznamov podľa rôznych stĺpcov
+- Výber obchodného partnera pri pridávaní záznamu o nakladaní s chladivom
+- Viac kontaktných osôb zákazníka
+
+## 0.9.7
+
+### Novinky
+
+- Pridané prístupové práva - možnosť zakázať niektoré operácie v zamknutej databáze (v prípade použitia vzdialenej databázy aj možnosť zakázať používateľom meniť záznamy, ktoré vytvoril iný používateľ)
+- Zamykanie záznamov nielen podľa pevného dátumu, ale aj podľa stanoveného veku v dňoch
+- Možnosť vyňať kontrolu alebo opravu z intervalu kontrol (vhodné pre kontroly do jedného mesiaca alebo opravy po havárii)
+- Program si už pamätá dátum a čas uloženia zmeny vo všetkých druhoch záznamov, a preto by sa pri zlučovaní databáz už nemali nahrať naspäť staršie záznamy (pokiaľ si používateľ explicitne nezvolí opak)
+- Možnosť vytvoriť kópiu zákazníka, okruhu, kontroly a opravy
+- Pridaný dátum vyradenia okruhu z prevádzky
+
+### Opravené chyby
+
+- Nová náplň z nominálnych kontrol už nie je zarátaná v tabuľke únikov podľa nasadenia
+- Priemerný ročný únik v tabuľke kontrol sa už počíta správne
+- Vyradené okruhy sa už nezobrazujú v agende
+- Vyradené okruhy už majú v oznámení prevádzkovateľa na konci roka 0 kg chladiva
+- Opravený východzí port pre pripájanie na vzdialenú databázu PostgreSQL na 5432
+
+### Zlepšenia
+
+- Uľahčenie zadávania čísiel IČO a IČ
+- Oznámenie prevádzkovateľa sa generuje za minulý rok s možnosťou vybrať aj ľubovoľný iný rok
+- Interval kontrol v karte o chladiacom okruhu zobrazuje slovo "Automatický" namiesto 0
