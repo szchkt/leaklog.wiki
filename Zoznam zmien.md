@@ -1,3 +1,14 @@
+## 1.0.0
+
+- Pridané riziká do kontrol
+- Pridaná možnosť zobraziť obchodného partnera v tabuľke nakladanie s chladivami pod skladom
+- Pridaná možnosť zobraziť informácie o servisnej organizácii na vrchu každého pohľadu (obrazovky) v programe
+- Čísla mesiacov na štítkoch
+- Vedľa dátumov kontrol s obrázkami sa zobrazuje ikona (kancelárska sponka), kliknutím na ktorú sa zobrazia priložené obrázky
+- Vložené obrázky sa zobrazujú priamo v dialógu o kontrole
+- Kontroly bez vybraného typu montážneho listu sa už nezobrazujú v zozname montážnych listov
+- Pridané odkazy na zoznam zmien a dokumentáciu do menu Pomoc
+
 ## 1.0.0-PREVIEW4
 
 - Leaklog odteraz používa databázu **RefProp** na výpočet teplôt zo zadaných tlakov
