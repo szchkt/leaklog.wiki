@@ -1,3 +1,10 @@
+## 1.0.1
+
+- Pridaná možnosť presunúť okruh k inému zákazníkovi – menu *Okruh* > *Presunúť okruh k inému zákazníkovi…*
+- Pridaná možnosť vynechať kontrolu vykonanú inou servisnou organizáciou – menu *Kontrola* > *Vynechať kontrolu…*
+- Opravený problém s priveľkým textom pri tlači na počítačoch s vysokým rozlíšením displeja
+- Zväčšené polia na zadávanie informácií o autorovi oznámenia prevádzkovateľa
+
 ## 1.0.0
 
 - Pridané riziká do kontrol
