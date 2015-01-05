@@ -1,3 +1,11 @@
+## 1.0.2
+
+- Pridaná možnosť zobraziť názvy okruhov v oznámení prevádzkovateľa
+- Pridané chladivá R141b, R152a, R413A, R438, R452A
+- Aktualizovaný vzhľad pre OS X 10.10 (Yosemite)
+- Opravené zlučovanie databáz (import z inej databázy)
+- Opravené problémy so vzdialenými (PostgreSQL) databázami
+
 ## 1.0.1
 
 - Pridaná možnosť presunúť okruh k inému zákazníkovi – menu *Okruh* > *Presunúť okruh k inému zákazníkovi…*
