@@ -1,6 +1,6 @@
 ## About Leaklog
 
-Leaklog is a leakage control system based on Regulation (EC) No 842/2006.
+Leaklog is a leakage control system based on Regulation (EC) No 517/2014.
 It logs findings and parameters of leakage checks, shows a history of the
 development of parameters, compares them with nominal ones and calculates
 the percentage of leakage.
