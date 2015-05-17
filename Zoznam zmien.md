@@ -1,3 +1,15 @@
+## 1.1.0
+
+- Leaklog odteraz používa **CO₂ ekvivalent** na vypočítanie dátumu nasledujúcej kontroly
+- Pridaný CO₂ ekvivalent a GWP do informácií o okruhu a na podrobný štítok
+- Pridané stĺpce chladivo a CO₂ ekvivalent do agendy
+- **Automatické zálohovanie** lokálnych databáz
+	- Leaklog udržuje do 10 záloh pre každú databázu
+	- Zálohy sa vytvárajú najviac raz denne pred otvorením databázy
+	- Dostupné cez menu *Databáza* > *Otvoriť priečinok so zálohami*
+- Pridaný poľský preklad (v spolupráci s organizáciou *PROZON Fundacja Ochrony Klimatu*)
+- Pridaná možnosť zadať číslo zahraničného osvedčenia a krajinu vydania pre každého kontrolóra
+
 ## 1.0.2
 
 - Pridaná možnosť zobraziť názvy okruhov v oznámení prevádzkovateľa
