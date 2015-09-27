@@ -1,3 +1,9 @@
+## 1.1.1
+
+- Opravené chyby v importe z inej databázy
+- Opravená chyba, ktorá spôsobovala duplikovanie kompresorov po úprave kontroly
+- Aktualizovaný vzhľad pre OS X 10.11 (El Capitan)
+
 ## 1.1.0
 
 - Leaklog odteraz používa **CO₂ ekvivalent** na vypočítanie dátumu nasledujúcej kontroly
