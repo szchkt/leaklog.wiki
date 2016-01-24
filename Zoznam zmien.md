@@ -1,3 +1,15 @@
+## 1.1.2
+
+- Pridaná možnosť vyradiť okruh len z agendy (nie z prevádzky)
+- Pridaný dôvod vyradenia okruhu
+- V zozname okruhov sa zobrazujú rovnaké stĺpce pre nevyradené a vyradené okruhy
+- Zobrazovanie čísiel s desatinnou čiarkou namiesto bodky
+- Stĺpce únik na sklade sú skryté, v nových záznamoch o nakladaní s chladivom už nie je možné zadať únik na sklade (existujúce údaje je možné zobraziť cez menu *Zobraziť* > *Stĺpce* > *Únik na sklade*)
+- Oznámenie prevádzkovateľa s prepočtom na CO₂ ekvivalent (je možné prepnúť naspäť na kilogramy)
+- Nové okruhy dostanú automaticky pridelené prvé voľné IČ
+- Polyesterový olej je predvolený pri pridávaní nového okruhu
+- Pri pridávaní kontroly alebo opravy sa predvyznačí aktuálne vybraný kontrolór
+
 ## 1.1.1
 
 - Opravené chyby v importe z inej databázy
