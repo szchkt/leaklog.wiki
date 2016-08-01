@@ -1,3 +1,11 @@
+## 1.1.3
+
+- **Úniky podľa nasadenia**
+	- Po novom samostatne pre jednotlivé roky s výpočtom váženého priemerného úniku za celé obdobie vedenia databázy
+	- Zohľadňujú sa dátumy uvedenia a vyradenia okruhov z prevádzky
+- Pridané chladivá R419A, R513A
+- Pridaná možnosť skryť okruhy vyradené pred zadaným dátumom v tabuľke všetkých okruhov
+
 ## 1.1.2
 
 - Pridaná možnosť vyradiť okruh len z agendy (nie z prevádzky)
