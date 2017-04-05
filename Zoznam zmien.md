@@ -1,3 +1,17 @@
+## 1.2.0
+
+- Pridané číslo šarže do záznamov o nakladaní s chladivom
+- Pridaná možnosť vložiť **poznámky** k zákazníkom, okruhom, kontrolám a záznamom o nakladaní s chladivom
+	- Poznámky je možné skryť cez menu *Zobraziť* > *Stĺpce* > *Poznámky*
+- Pridaný český preklad (v spolupráci s českým *Zväzom chladiacej a klimatizačnej techniky*)
+- Aktualizované pravidlá na určenie nadlimitného úniku podľa CO₂ ekvivalentu
+- Možnosť použiť GWP vo výpočtoch (premenná `gwp`)
+- Program nedovolí odstrániť zákazníkov a okruhy, ak by to ovplyvnilo sklad (ak existujú kontroly s pohybom chladiva)
+- Program nedovolí zmeniť chladivo v okruhu, ak by to ovplyvnilo sklad (ak existujú kontroly s pohybom chladiva)
+- Možnosť zahrnúť v tlačenom a PDF výstupe hlavičku servisnej organizácie, aj keď nie je zobrazená v programe (menu *Zobraziť* > *Tlačiť informácie o servisnej organizácii*)
+- Pridané chladivá R448A, R449A, R450A
+- Menej výrazné šedé okraje tabuliek a svetlejšie farby v agende
+
 ## 1.1.3
 
 - **Úniky podľa nasadenia**
