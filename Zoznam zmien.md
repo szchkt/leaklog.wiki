@@ -1,3 +1,13 @@
+## 1.2.1
+
+- Možnosti *Nominálna kontrola* a *Oprava* zlúčené do vysúvacieho menu **Typ kontroly**
+	- Pridaná možnosť **Kontrola do jedného mesiaca**
+- Väčšina stĺpcov v tabuľke Okruhy sa dá skryť v menu *Zobraziť* > *Stĺpce*
+- Pridaná možnosť vylúčiť okruhy pod 5 t CO₂ ekvivalentu z oznámenia prevádzkovateľa
+- Pridané filtrovanie podľa chladiva v sklade
+- Pridané chladivá C4F8, R41, R134, R143, R152, R161, R236cb, R236ea, R245ca, R407H, R434A, R442A, R717, R744, R1150, R1234ze
+- Pri duplikovaní a vyradení okruhu sa dátum uvedenia do prevádzky prednastaví na dátum vyradenia z prevádzky pôvodného okruhu a množstvo chladiva sa prednastaví na 0
+
 ## 1.2.0
 
 - Pridané číslo šarže do záznamov o nakladaní s chladivom
