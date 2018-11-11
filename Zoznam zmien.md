@@ -1,3 +1,22 @@
+## 2.0.1
+
+- Pridaný CO₂ ekvivalent do tabuľky kontrol
+- Pridaná možnosť ponechať IČ okruhu pri duplikovaní a vyradení okruhu
+- Menšie písmo pri tlači a exporte do PDF
+- Na e-mailové adresy zákazníkov sa už dá kliknutím poslať e-mail
+- Opravené problémy s upozorneniami
+
+## 2.0.0
+
+- **Synchronizácia s [Leaklog.org](https://leaklog.org)** – novou webovou verziou Leaklogu
+	- Zdieľanie a kolaborácia na jednej databáze z viacerých počítačov
+	- Práca offline, vykonané zmeny sa zosynchronizujú neskôr
+	- Prístup do databázy odkiaľkoľvek cez webový prehliadač
+
+## 1.2.2
+
+- Pridaný CO₂ ekvivalent do tabuľky kontrol
+
 ## 1.2.1
 
 - Možnosti *Nominálna kontrola* a *Oprava* zlúčené do vysúvacieho menu **Typ kontroly**
