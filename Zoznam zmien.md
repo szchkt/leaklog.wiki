@@ -1,3 +1,9 @@
+## 2.0.2
+
+- Opravené duplikovanie zákazníkov, okruhov, kontrol a opráv
+- Opravená funkcia presunúť okruh
+- Opravená funkcia tlačiť (Windows)
+
 ## 2.0.1
 
 - Pridaný CO₂ ekvivalent do tabuľky kontrol
