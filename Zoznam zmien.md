@@ -1,3 +1,10 @@
+## 2.0.3
+
+- Používateľské meno z Leaklog.org sa odteraz používa v poli Autor záznamu
+- Opravené chýbajúce informácie o kontrolórovi na podrobných štítkoch
+- Opravené oznamovanie čísiel osvedčení kontrolórov
+- Opravená agenda pri práci s PostgreSQL databázami
+
 ## 2.0.2
 
 - Opravené duplikovanie zákazníkov, okruhov, kontrol a opráv
