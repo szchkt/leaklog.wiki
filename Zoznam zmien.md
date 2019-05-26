@@ -1,3 +1,16 @@
+## 2.0.4
+
+- Možnosť **označiť zákazníkov a okruhy hviezdičkou** a filter na zobrazenie len záznamov s hviezdičkou
+- Dva riadky údajov o okruhu v tabuľkách kontrol
+- Program si pamätá naposledy použitý priečinok pri otváraní/ukladaní súborov
+- Možnosť usporiadať záznamy podľa väčšiny stĺpcov v tabuľke zákazníkov a okruhov
+- Sériové čísla kompresorov vo výpise z kontroly
+- Prechod k zákazníkovi alebo okruhu z agendy je možný už aj kliknutím na meno zákazníka/okruhu
+- „Množstvo chladiva“ pri pridávaní/úprave okruhu premenované na „Predplnené množstvo chladiva“
+- Opravené poradie okruhov v oznámení prevádzkovateľa
+- Opravených niekoľko chýb súvisiacich s kompresormi v tabuľkách kontrol
+- Opravených niekoľko chýb vo filtrovaní
+
 ## 2.0.3
 
 - Používateľské meno z Leaklog.org sa odteraz používa v poli Autor záznamu
