@@ -1,3 +1,8 @@
+## 2.0.5
+
+- Opravená chyba, ktorá zabraňovala načítaniu veľkých tabuliek
+- Opravené zobrazenie kontaktných osôb v stĺpci Prevzal po presunutí okruhu k inému zákazníkovi
+
 ## 2.0.4
 
 - Možnosť **označiť zákazníkov a okruhy hviezdičkou** a filter na zobrazenie len záznamov s hviezdičkou
