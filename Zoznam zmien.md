@@ -1,3 +1,10 @@
+## 2.0.6
+
+- Pridaný filter na zobrazenie len záznamov s hviezdičkou do tabuliek kontrol a oznámenia prevádzkovateľa
+- Opravené zobrazenie hodnoty -273,15 v tabuľkách pre chladivá, ktoré nie sú v konverznej tabuľke tlakov na teploty
+- Opravené rôzne problémy s tabuľkou kontrol
+- Opravené nefunkčné filtre vo všetkých okrem prvej karty
+
 ## 2.0.5
 
 - Opravená chyba, ktorá zabraňovala načítaniu veľkých tabuliek
