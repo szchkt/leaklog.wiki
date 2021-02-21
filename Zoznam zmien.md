@@ -1,3 +1,10 @@
+## 2.1.0
+
+- Podpora pre **viaceré servisné organizácie** v jednej databáze
+	- Užitočné aj pre pobočky a tímy jednej servisnej organizácie
+- Pridané chladivá R1233zd, R452B, R454C
+- Opravený CSV import zákazníkov a okruhov (pridaná možnosť importovať poznámky)
+
 ## 2.0.6
 
 - Pridaný filter na zobrazenie len záznamov s hviezdičkou do tabuliek kontrol a oznámenia prevádzkovateľa
