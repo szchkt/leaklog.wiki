@@ -8,7 +8,7 @@ internet používať aj viacerí zamestnanci naraz.
 Inštrukcie v tomto dokumente sú určené pre skúsených používateľov, resp. správcov
 firemného servera.
 V prípade, že vaša firma má k dispozícii server, ale potrebujete s nasadením
-databázy pomoc, kontaktujte zväz na adrese <webmaster@szchkt.org>.
+databázy pomoc, kontaktujte zväz na adrese <web@szchkt.org>.
 
 Databázový softvér
 ------------------
