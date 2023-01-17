@@ -9,11 +9,11 @@ Popis danej situácie:
 
 ## Odpoveď
 
-Chladiace okruhy rozlišujeme s obsahom chladiva do 3 a nad 3 kg. Chladiace okruhy do 3 kg nie je nutné evidovať v podrobnom záznamníku. Stačí zaviesť záznamy (opravy) do jednoduchého záznamníka: jeden o zhodnotení chladiva R22 a druhý o doplnení chladiva R422D. Okrem toho je potrebný záznam o predaji zhodnoteného chladiva.
+Chladiace okruhy rozlišujeme s obsahom chladiva do 5 a nad 5 t CO₂ ekvivalentu. Chladiace okruhy do 5 t CO₂ ekvivalentu nie je nutné evidovať v podrobnom záznamníku. Stačí zaviesť záznamy (opravy) do jednoduchého záznamníka: jeden o zhodnotení chladiva R22 a druhý o doplnení chladiva R422D. Okrem toho je potrebný záznam o predaji zhodnoteného chladiva.
 
 Týmito zápismi bude vidieť, že v zariadení bolo pôvodne chladivo R22, ktoré bolo zhodnotené a následne predané ako zhodnotené (pozri Správy 2/2014 strana 18).
 
-Postup pre okruhy **do 3 kg**:
+Postup pre okruhy **do 5 t CO₂ ekvivalentu**:
 
 1. Do jednoduchého záznamníka zaviesť záznam o zhodnotení chladiva R22. Zhodnotené chladivo pribudne na sklad.
 2. Zaviesť záznam o nakladaní s chladivom, v ktorom sa zhodnotené chladivo predá (pole „Predané zhodnotené“) certifikovanej organizácii oprávnenej aj na nebezpečné odpady (Arguss, Electrorecycling, Fecupral). Danú certifikovanú organizáciu je potrebné uviesť v zázname. Tým zhodnotené chladivo zmizne zo skladu.
@@ -21,7 +21,7 @@ Postup pre okruhy **do 3 kg**:
 
 Odporúčame ku zhodnoteniu i doplneniu chladiva uviesť aj chladiaci okruh.
 
-Pre okruhy **nad 3 kg** je postup zložitejší:
+Pre okruhy **nad 5 t CO₂ ekvivalentu** je postup zložitejší:
 
 1. Zaevidovať zariadenie do Leaklogu s chladivom R22. Uvedené množstvo chladiva pri vytváraní okruhu nie je odpočítané zo skladu.
 2. Zaviesť kontrolu, v ktorej sa zhodnotí chladivo R22. Do opatrení uviesť, že zariadenie bude metódou drop-in naplnené chladivom R422D. Zhodnotené chladivo pribudne na sklad.
