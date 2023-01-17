@@ -1,3 +1,5 @@
+> ### Tento dokument je archivovaný. Namiesto vlastného databázového servera odporúčame použiť službu [leaklog.org](https://leaklog.org).
+
 Komu je tento dokument určený
 -----------------------------
 
