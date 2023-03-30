@@ -1,3 +1,13 @@
+## 2.2.0
+
+- Pridaný **typ opravy** (_Oprava_ alebo _Uvedenie do prevádzky_)
+- Pridávanie **kontrol** je teraz možné **pre viac okruhov** naraz
+	- Ak nie je vybraný okruh pri pridávaní kontroly, zobrazí sa nové okno s výberom okruhov
+	- Leaklog predvyberie okruhy, ktoré už potrebujú kontrolu
+- Pridaná _Webová stránka_ a _Odkaz na mapy_ do zákazníkov
+- Pridané ORC do druhov nasadenia
+- Pridané chladivá PFC-1102, R454B, R455A, R514A, R723
+
 ## 2.1.0
 
 - Podpora pre **viaceré servisné organizácie** v jednej databáze
