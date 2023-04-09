@@ -1,3 +1,8 @@
+## 2.2.1
+
+- Pridaný srbský preklad (v spolupráci so *Srđanom Đokićom, [Zväz klimatizačných technikov Srbska](https://unijaserviseraklima.rs)*)
+- Opravené označovanie zákazníkov a okruhov hviezdičkou
+
 ## 2.2.0
 
 - Pridaný **typ opravy** (_Oprava_ alebo _Uvedenie do prevádzky_)
