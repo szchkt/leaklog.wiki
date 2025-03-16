@@ -1,3 +1,10 @@
+## 2.3.0
+
+- Aktualizácia podľa **nariadenia (EÚ) 2024/573**
+	- Sklad regenerovaného chladiva
+	- Doplnenie recyklovaného a regenerovaného chladiva v kontrolách a opravách
+- Opravený napravo odrezaný tlačený výstup
+
 ## 2.2.1
 
 - Pridaný srbský preklad (v spolupráci so *Srđanom Đokićom, [Zväz klimatizačných technikov Srbska](https://unijaserviseraklima.rs)*)
