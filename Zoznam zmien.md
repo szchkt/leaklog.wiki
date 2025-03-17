@@ -1,3 +1,7 @@
+## 2.3.1
+
+- Opravená chyba pri pridávaní alebo úprave kontrol
+
 ## 2.3.0
 
 - Aktualizácia podľa **nariadenia (EÚ) 2024/573**
