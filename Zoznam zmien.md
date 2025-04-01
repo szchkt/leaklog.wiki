@@ -1,3 +1,7 @@
+## 2.3.2
+
+- Opravené pridávanie záznamov o nakladaní s chladivom len s regenerovaným chladivom
+
 ## 2.3.1
 
 - Opravená chyba pri pridávaní alebo úprave kontrol
