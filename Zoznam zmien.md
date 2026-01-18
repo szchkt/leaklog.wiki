@@ -1,3 +1,11 @@
+## 2.3.3
+
+- Pridané chladivo R1270
+- Pridané poznámky do zoznamu kontrol (potrebné zapnúť v menu Zobraziť)
+- Doplnené recyklované a regenerované chladivo do oznámenia prevádzkovateľa
+- Na štítkoch sa použije telefón a e-mail kontrolóra (namiesto servisnej organizácie) ak je vyplnený
+- Opravený import okruhov, opráv, nakladania s chladivom a kontrolórov
+
 ## 2.3.2
 
 - Opravené pridávanie záznamov o nakladaní s chladivom len s regenerovaným chladivom
