@@ -1,3 +1,20 @@
+## 2.4.0
+
+- Pridaný maďarský preklad
+- Pridané pečiatky servisných organizácií a kontrolórov do výpisu z kontroly, tabuliek kontrol a oznámenia prevádzkovateľa
+- Pridaný pohľad Obchodní partneri s možnosťou pridávať, upravovať a odstraňovať partnerov vrátane kontaktných údajov, webovej stránky a poznámok
+- Pridaná možnosť odstrániť záznam o nakladaní s chladivom priamo v okne na jeho úpravu
+- Vynechávanie kontrol je teraz možné pre viac okruhov naraz
+- Pridané tlačidlo na výber okruhov označených hviezdičkou a stĺpec Miesto prevádzky do okna s výberom okruhov
+- Pridaná možnosť odstrániť hviezdičku zo všetkých okruhov vybraného zákazníka
+- Ak nie je vybraný zákazník, pohľad Okruhy teraz zobrazuje okruhy zoskupené podľa zákazníkov
+- Pri výbere chladiva v okruhoch a opravách sa teraz zobrazujú len chladivá evidované v sklade
+- Hlavičky tabuliek zostávajú viditeľné aj pri posúvaní
+- Program si pamätá pozíciu posúvania pri prepínaní medzi pohľadmi
+- Hľadaný výraz sa teraz zvýrazní aj po prepnutí pohľadu
+- Pridaná podpora klávesov Enter a Escape v oknách na prihlásenie, O programe a na zmenu jazyka
+- Opravené preklepy a gramatické chyby v prekladoch
+
 ## 2.3.3
 
 - Pridané chladivo R1270
